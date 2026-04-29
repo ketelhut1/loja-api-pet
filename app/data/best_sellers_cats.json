@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ali-cat-001",
+    "title": "Brinquedo Interativo Laser para Gatos",
+    "category": "cats",
+    "price_brl": 79.9,
+    "currency": "BRL",
+    "monthly_sales": 12450,
+    "rating": 4.8,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-laser.jpg",
+    "product_url": "https://aliexpress.com/item/cat-laser",
+    "tags": [
+      "brinquedo",
+      "interativo"
+    ]
+  },
+  {
+    "id": "ali-cat-002",
+    "title": "Fonte de Agua Automatica 2L para Gatos",
+    "category": "cats",
+    "price_brl": 119.9,
+    "currency": "BRL",
+    "monthly_sales": 11120,
+    "rating": 4.9,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-fountain.jpg",
+    "product_url": "https://aliexpress.com/item/cat-fountain",
+    "tags": [
+      "agua",
+      "saude"
+    ]
+  },
+  {
+    "id": "ali-cat-003",
+    "title": "Escova Removedora de Pelos para Gatos",
+    "category": "cats",
+    "price_brl": 39.9,
+    "currency": "BRL",
+    "monthly_sales": 10540,
+    "rating": 4.7,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-brush.jpg",
+    "product_url": "https://aliexpress.com/item/cat-brush",
+    "tags": [
+      "higiene",
+      "pelos"
+    ]
+  },
+  {
+    "id": "ali-cat-004",
+    "title": "Arranhador de Parede com Catnip",
+    "category": "cats",
+    "price_brl": 58.5,
+    "currency": "BRL",
+    "monthly_sales": 9920,
+    "rating": 4.6,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-scratcher.jpg",
+    "product_url": "https://aliexpress.com/item/cat-scratcher",
+    "tags": [
+      "arranhador",
+      "catnip"
+    ]
+  },
+  {
+    "id": "ali-cat-005",
+    "title": "Comedouro Automatico com Timer",
+    "category": "cats",
+    "price_brl": 199.9,
+    "currency": "BRL",
+    "monthly_sales": 7340,
+    "rating": 4.8,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-feeder.jpg",
+    "product_url": "https://aliexpress.com/item/cat-feeder",
+    "tags": [
+      "alimentacao",
+      "automatico"
+    ]
+  },
+  {
+    "id": "ali-cat-006",
+    "title": "Cama Donut Macia Anti-Ansiedade",
+    "category": "cats",
+    "price_brl": 109.0,
+    "currency": "BRL",
+    "monthly_sales": 6110,
+    "rating": 4.8,
+    "supplier": "AliExpress",
+    "image_url": "https://example.com/images/cat-bed-donut.jpg",
+    "product_url": "https://aliexpress.com/item/cat-bed-donut",
+    "tags": [
+      "cama",
+      "conforto"
+    ]
+  }
+]

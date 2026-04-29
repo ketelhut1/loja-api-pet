@@ -73,6 +73,7 @@ class SyncPayload(BaseModel):
 class Settings(BaseModel):
     api_key: str
     data_ttl_seconds: int
+    profit_multiplier: float
     aliexpress_feed_url: str | None
     aliexpress_source_name: str
     aliexpress_auth_mode: Literal["none", "bearer", "x-api-key"]
@@ -84,6 +85,7 @@ def get_settings() -> Settings:
     return Settings(
         api_key=os.getenv("API_KEY", "troque-essa-chave"),
         data_ttl_seconds=int(os.getenv("DATA_TTL_SECONDS", "180")),
+        profit_multiplier=float(os.getenv("PROFIT_MULTIPLIER", "1.6")),
         aliexpress_feed_url=os.getenv("ALIEXPRESS_FEED_URL"),
         aliexpress_source_name=os.getenv("ALIEXPRESS_SOURCE_NAME", "aliexpress-feed"),
         aliexpress_auth_mode=os.getenv("ALIEXPRESS_AUTH_MODE", "none"),
@@ -249,15 +251,16 @@ def get_store_home(limit: int = Query(default=8, ge=1, le=50)) -> dict:
 @app.get("/api/v1/frontend/cards")
 def get_frontend_cards(limit: int = Query(default=12, ge=1, le=60)) -> list[dict[str, Any]]:
     products = get_best_sellers(limit)
+    settings = get_settings()
     return [
         {
             "id": p.id,
             "title": p.title,
-            "price_brl": p.price_brl,
+            "cost_price_brl": p.price_brl,
+            "sale_price_brl": round(p.price_brl * settings.profit_multiplier, 2),
             "monthly_sales": p.monthly_sales,
             "rating": p.rating,
             "image_url": p.image_url,
-            "product_url": p.product_url,
             "badge": "Mais vendido",
         }
         for p in products
